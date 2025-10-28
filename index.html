@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teras Kupi - Kopi & WiFi Santai</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fdfbf7;
+      color: #333;
+    }
+    header {
+      background-color: #b57a4e;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      text-align: center;
+      margin: 10px 0;
+    }
+    nav button {
+      background-color: #b57a4e;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      margin: 4px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    section {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+    .produk {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .produk-item {
+      background: #faf5ef;
+      width: 45%;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 6px;
+    }
+    .wa-button {
+      display: inline-block;
+      background-color: #25d366;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    form input, form textarea, form select, form button {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    form button {
+      background-color: #b57a4e;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Teras Kupi</h1>
+    <p>Kopi sachet • Voucher WiFi • Indomie — harga terjangkau, suasana santai di teras</p>
+  </header>
+
+  <nav>
+    <button onclick="location.href='#produk'">Produk</button>
+    <button onclick="location.href='#kontak'">Kontak</button>
+  </nav>
+
+  <section id="produk">
+    <h2>Produk Unggulan</h2>
+    <div class="produk">
+      <div class="produk-item">
+        <h3>Kopi Sachet</h3>
+        <p>Rp 5.000</p>
+      </div>
+      <div class="produk-item">
+        <h3>Indomie</h3>
+        <p>Rp 8.000</p>
+      </div>
+      <div class="produk-item">
+        <h3>Voucher WiFi</h3>
+        <p>Rp 3.000 / jam</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Lokasi & Kontak</h2>
+    <p><strong>Alamat:</strong><br>Bireun, Matang GLP 2</p>
+    <p><strong>Kontak WhatsApp:</strong><br>
+      <a href="https://wa.me/6282259431525" class="wa-button" target="_blank">Chat via WhatsApp</a>
+    </p>
+    <p><strong>Jam buka:</strong> 09.00 – 21.00<br>
+      Duduk santai di teras rumah, tersedia colokan dan WiFi. Terima pesanan takeaway ☕
+    </p>
+
+    <form>
+      <label>Nama</label>
+      <input type="text" placeholder="Nama Anda">
+
+      <label>No. HP / WhatsApp</label>
+      <input type="text" placeholder="0822-xxxx-xxxx">
+
+      <label>Pilih produk</label>
+      <select>
+        <option>Kopi Sachet</option>
+        <option>Indomie</option>
+        <option>Voucher WiFi</option>
+      </select>
+
+      <label>Pesan / jam kedatangan</label>
+      <textarea placeholder="Contoh: Datang jam 7 malam"></textarea>
+
+      <button type="submit">Kirim Pesan (demo)</button>
+    </form>
+  </section>
+
+  <footer style="text-align:center; padding:15px; background:#f0e6db;">
+    <p>© 2025 Teras Kupi — Dibuat oleh Sayed Muhammad Kaysan</p>
+  </footer>
+
+</body>
+</html>
